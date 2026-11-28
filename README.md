@@ -1,1 +1,20 @@
-# Life-Manager-Pro-Releases
+# Life Manager Pro
+
+Life Manager Pro is a personal telemetry web app for tasks, calendar, biometrics, nutrition, and daily goals. Use it in a browser or install it on your phone.
+
+**[Open Life Manager Pro](https://arkconceptsdev.github.io/Life-Manager-Pro-Releases/)**
+
+## Install on your phone
+
+Open the link in your mobile browser. On Android, use **Install app** or **Add to Home screen** from the browser menu. On iPhone, use **Share → Add to Home Screen** in Safari.
+
+LMP keeps records in the browser where you enter them. To bring your existing desktop records onto your phone, export them on the desktop and import them on the phone before syncing.
+
+## Sync with Quinn over your LAN
+
+1. Start your local backend with LAN sync enabled and authorize the origin `https://arkconceptsdev.github.io`.
+2. Connect your phone to the same LAN as the backend PC. Make sure the phone trusts the PC's LAN HTTPS certificate.
+3. In LMP's **Settings → Network**, manually enter the IP and port shown in the backend console. Test the connection, then enter your backend password to authorize this browser.
+4. Sync to send the phone's LMP snapshot to Quinn.
+
+Snapshot sync uploads your records to your local backend. It does not download or merge records between browsers. The published app contains no preset backend address, password, private key, or personal records.
