@@ -18,3 +18,7 @@ LMP keeps records in the browser where you enter them. To bring your existing de
 4. Sync to send the phone's LMP snapshot to Quinn.
 
 Snapshot sync uploads your records to your local backend. It does not download or merge records between browsers. The published app contains no preset backend address, password, private key, or personal records.
+
+## Listen to Quinn on your phone
+
+In LMP 2.11.0, use **Quinn Audio** next to **Sync Now** after connecting to a backend with the audio relay enabled. The phone receives new Piper replies over the authenticated LAN connection, independently of snapshot sync. Use **Quinn Audio** again to stop listening.
