@@ -10,15 +10,19 @@ Open the link in your mobile browser. On Android, use **Install app** or **Add t
 
 LMP keeps records in the browser where you enter them. To bring your existing desktop records onto your phone, export them on the desktop and import them on the phone before syncing.
 
-## Sync with Quinn over your LAN
+## Sync with Qwen over your LAN
 
 1. Start your local backend with LAN sync enabled and authorize the origin `https://arkconceptsdev.github.io`.
 2. Connect your phone to the same LAN as the backend PC. Make sure the phone trusts the PC's LAN HTTPS certificate.
 3. In LMP's **Settings → Network**, manually enter the IP and port shown in the backend console. Test the connection, then enter your backend password to authorize this browser.
-4. Sync to send the phone's LMP snapshot to Quinn.
+4. Sync to send the phone's LMP snapshot to Qwen.
 
 Snapshot sync uploads your records to your local backend. It does not download or merge records between browsers. The published app contains no preset backend address, password, private key, or personal records.
 
-## Listen to Quinn on your phone
+## Listen to Qwen on your phone
 
-In LMP 2.11.0, use **Quinn Audio** next to **Sync Now** after connecting to a backend with the audio relay enabled. The phone receives new Piper replies over the authenticated LAN connection, independently of snapshot sync. Use **Quinn Audio** again to stop listening.
+In LMP 2.11.0, use **Qwen Audio** next to **Sync Now** after connecting to a backend with the audio relay enabled. The phone receives new Piper replies over the authenticated LAN connection, independently of snapshot sync. Use **Qwen Audio** again to stop listening.
+
+## Use your phone microphone
+
+In **Settings**, connect the browser to your updated Qwen backend over HTTPS. Open **Qwen Microphone** below the network settings. Tap the white square to start, then tap again to stop and send. **Qwen Audio** plays the reply on the phone when the backend audio relay is enabled.
