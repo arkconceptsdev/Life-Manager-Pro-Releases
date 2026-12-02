@@ -26,3 +26,5 @@ In LMP 2.11.0, use **Qwen Audio** next to **Sync Now** after connecting to a bac
 ## Use your phone microphone
 
 In **Settings**, connect the browser to your updated Qwen backend over HTTPS. Open **Qwen Microphone** below the network settings. Tap the white square to start, then tap again to stop and send. **Qwen Audio** plays the reply on the phone when the backend audio relay is enabled.
+
+In LMP 2.13.4, **Close Modal** appears below the microphone while a schedule is open on the desktop Control Panel. It requires the matching Qwen backend update.
