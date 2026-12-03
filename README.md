@@ -34,3 +34,5 @@ In LMP 2.13.4, **Close Modal** appears below the microphone while a schedule is 
 In LMP 2.13.5, open **Agents** to view Replit and Codex activity and review their task queues. Enable **Agent Audio** to hear plan narration. The microphone on the Codex card sends a transcription to **Message Codex** on the desktop Control Panel for review before you send it. These features require the matching Qwen backend and Control Panel update.
 
 In LMP 2.13.6, agent queues and plan reviews synchronize with the desktop Control Panel and follow your LMP theme. Codex completions appear with a green checkmark in the activity feed. After dictating, review the complete draft in LMP and tap **Send to Codex** to confirm. Restart your local Qwen backend and refresh the Control Panel to use these changes.
+
+In LMP 2.13.7, a verified Codex send closes the dictation review. **Cancel** discards the dictated text while preserving unrelated text in the desktop Control Panel draft. Codex and Replit show completion in the same place on their agent cards. Use the matching local Qwen backend and Control Panel update.
